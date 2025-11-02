@@ -116,18 +116,6 @@ export default function MartivoHomepage() {
             </div>
           </div>
         </div>
-
-        {/* Carousel Navigation Arrows */}
-        <button className="absolute left-4 top-1/2 -translate-y-1/2 w-12 h-12 bg-white/10 hover:bg-orange-500 backdrop-blur-sm rounded-full flex items-center justify-center transition-colors group hidden lg:flex">
-          <svg className="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-            <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M15 19l-7-7 7-7" />
-          </svg>
-        </button>
-        <button className="absolute right-4 top-1/2 -translate-y-1/2 w-12 h-12 bg-white/10 hover:bg-orange-500 backdrop-blur-sm rounded-full flex items-center justify-center transition-colors group hidden lg:flex">
-          <svg className="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-            <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M9 5l7 7-7 7" />
-          </svg>
-        </button>
       </section>
 
     

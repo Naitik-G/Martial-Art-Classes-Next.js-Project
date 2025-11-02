@@ -60,7 +60,7 @@ export const navLinks = [
 
 // Site branding data
 export const siteConfig = {
-  name: 'MARTIVO',
+  name: 'DragonDojo',
   logo: {
     icon: 'shield', // shield icon identifier
     bgColor: 'bg-orange-500'

@@ -2,6 +2,7 @@
 
 import { useState } from 'react';
 import { MapPin, Phone, Mail, Facebook, Twitter, Instagram, Youtube } from 'lucide-react';
+import Image from 'next/image';
 
 export default function Footer() {
   const [email, setEmail] = useState('');
@@ -26,11 +27,15 @@ export default function Footer() {
           <div className="space-y-6">
             <div className="flex items-center space-x-3">
               <div className="w-12 h-12 bg-orange-500 rounded-full flex items-center justify-center">
-                <svg viewBox="0 0 24 24" fill="white" className="w-7 h-7">
-                  <path d="M12 2L4 7v6c0 5.55 3.84 10.74 9 12 5.16-1.26 9-6.45 9-12V7l-8-5z"/>
-                </svg>
+               <Image
+                                 src="/logo.svg"
+                                 width={500}
+                                 height={500}
+                               alt="Picture of the author"
+                               className='border rounded-full bg-white'
+                               />
               </div>
-              <span className="text-2xl font-bold tracking-wide">MARTIVO</span>
+              <span className="text-2xl font-bold tracking-wide">DragonDojo</span>
             </div>
 
             <p className="text-gray-400 leading-relaxed">
@@ -193,7 +198,7 @@ export default function Footer() {
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-6">
           <div className="flex flex-col md:flex-row justify-between items-center space-y-4 md:space-y-0">
             <p className="text-gray-400 text-sm text-center md:text-left">
-              Copyright © 2025 Martivo All Right Reserved.
+              Copyright © 2025 Indian Dev All Right Reserved.
             </p>
             
             <div className="flex items-center space-x-6 text-sm text-gray-400">

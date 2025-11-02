@@ -3,6 +3,7 @@
 import { useState } from 'react';
 import { Menu, X } from 'lucide-react';
 import { navLinks, siteConfig } from './data';
+import Image from 'next/image';
 
 export default function Header() {
   const [isMenuOpen, setIsMenuOpen] = useState(false);
@@ -13,10 +14,14 @@ export default function Header() {
         <div className="flex items-center justify-between h-20">
           {/* Logo */}
           <div className="flex items-center space-x-3">
-            <div className={`w-12 h-12 ${siteConfig.logo.bgColor} rounded-full flex items-center justify-center`}>
-              <svg viewBox="0 0 24 24" fill="white" className="w-7 h-7">
-                <path d="M12 2L4 7v6c0 5.55 3.84 10.74 9 12 5.16-1.26 9-6.45 9-12V7l-8-5z"/>
-              </svg>
+            <div className="w-12 h-12 rounded-full flex items-center justify-center">
+               <Image
+                  src="/logo.svg"
+                  width={500}
+                  height={500}
+                alt="Picture of the author"
+                className='border rounded-full bg-white'
+                />
             </div>
             <span className="text-2xl font-bold tracking-wide text-white">
               {siteConfig.name}
